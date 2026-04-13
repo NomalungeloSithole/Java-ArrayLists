@@ -1,0 +1,40 @@
+package algorithm;
+
+import java.util.ArrayList;
+
+public class main {
+
+    public static void main(String[] args) {
+        
+        ArrayList<Integer> num = new ArrayList<>();
+        num.add(10);
+        num.add(20);
+        num.add(30);
+        
+        int sum = addition(num);
+        System.out.println("The sum of the arraylist is " + sum);   
+
+        int calc = largest(num);
+		    System.out.println("The largest number is " + calc);	
+    }    
+
+    public static int addition(ArrayList<Integer> num) {
+        int sum = 0;
+        for (int i = 0; i < num.size(); i++) {
+                sum += num.get(i);
+            
+        }
+        return sum;
+    }
+
+    public static int largest(ArrayList<Integer> num) {
+    int max = num.get(0);
+	    for (int j = 0; j < num.size(); j++) {
+		    if(num.get(j)>max) {
+			  max=num.get(j);	
+			}
+		
+	}
+	    return max;
+		}
+}
